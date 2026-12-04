@@ -1,41 +1,21 @@
-# Hi there, I'm Yonathan (Joy) 👋
+### Hi, I'm Yonathan Pelealu
 
-**Software Developer & Technical Lead** at Cargo Community Network
+Backend engineer from Semarang, Indonesia. Since 2022 I've worked remotely for Cargo Community Network, a Singapore logistics company, building Node.js and MongoDB services that run in production every day. I've also led the team there: making architecture calls, reviewing code, and helping newer developers get up to speed.
 
-I'm a passionate developer with nearly 4 years of experience building and optimizing microservices architectures. I specialize in performance optimization, system architecture, and mentoring developers to write better code.
+**What I work on**
 
-## 🚀 What I Do
+- Node.js and TypeScript backends with MongoDB and PostgreSQL
+- Deployments on Docker Swarm behind nginx, including services that need CIFS/SMB shared storage
+- Azure DevOps CI/CD pipelines with SonarQube and OWASP Dependency-Check
+- Production support: I'm part of the on-duty rotation and usually end up on the odd bugs
 
-- **Technical Leadership**: Lead architecture decisions, code reviews, and mentor junior developers
-- **Performance Optimization**: Improved critical system loading times from 15+ seconds to under 5 seconds
-- **Microservices Architecture**: Work with 100+ microservices across booking, payments, and logistics domains
-- **Duty Support**: Maintain 100% ticket resolution rate while handling production incidents
+**A few things here**
 
-## 💻 Tech Stack
+- [mariKost](https://github.com/YonathanPelealu/mariKost): boarding-house management app for tracking rent payments and rooms (TypeScript)
+- [JoyViews](https://github.com/YonathanPelealu/JoyViews): a code review assistant (TypeScript)
 
-**Languages**: JavaScript (Node.js), TypeScript, Go, PHP
+Most of my day-to-day work lives in private company repositories, so this profile only shows part of it.
 
-**Backend**: Express.js, NestJS, Laravel, Microservices Architecture
+**Open to** freelance and contract work: Node.js backends, Docker deployments, CI/CD setup.
 
-**Databases**: MongoDB, PostgreSQL, Redis
-
-**DevOps**: Docker, Docker Swarm, CI/CD, Git
-
-**Architecture**: RESTful APIs, Event-Driven Systems, Service Mesh
-
-## 🏆 Recent Achievements
-
-- 🎯 **Performance Champion**: Reduced SQPP loading time by 67% through systematic refactoring across multiple services
-- 👥 **Team Mentor**: Successfully onboarded and mentored new developers while managing knowledge transfers
-- 🔧 **Infrastructure Optimization**: Resolved critical MongoDB performance issues in production environment with 280+ service replicas
-- 📊 **Consistent Excellence**: Achieved "above expectation" performance reviews for 4 consecutive years
-
-## 📫 Let's Connect
-
-- 💼 Currently working remotely from Indonesia for Singapore-based tech company
-- 🌱 Continuously learning about system architecture, performance optimization, and team leadership
-- 💬 Open to discussing microservices, Node.js optimization, and technical leadership topics
-
----
-
-⚡ *"Clean code is not written by following a set of rules. You know you are working on clean code when each routine you read turns out to be pretty much what you expected."* - Robert C. Martin
+[LinkedIn](https://www.linkedin.com/in/yonathan-pelealu-b56061170/)
