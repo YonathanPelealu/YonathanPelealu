@@ -11,6 +11,7 @@ Backend engineer from Semarang, Indonesia. Since 2022 I've worked remotely for C
 
 **A few things here**
 
+- [node-swarm-starter](https://github.com/YonathanPelealu/node-swarm-starter): Node.js + MongoDB behind nginx on Docker Swarm, with secrets, health checks, rolling updates that roll back on failure, and CI. The README explains why each piece is there.
 - [mariKost](https://github.com/YonathanPelealu/mariKost): boarding-house management app for tracking rent payments and rooms (TypeScript)
 - [JoyViews](https://github.com/YonathanPelealu/JoyViews): a code review assistant (TypeScript)
 
